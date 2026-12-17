@@ -1,4 +1,5 @@
 // Flag Quiz
+
 const countries = [
     // Europe
     {name: "France", code: "fr", region: "Europe"},
