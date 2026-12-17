@@ -23,7 +23,6 @@ const countries = [
    {name: "Thailand", code: "th", region: "Asia"},
    {name: "Vietnam", code: "vn", region: "Asia"},
    {name: "Indonesia", code: "id", region: "Asia"},
-   {name: "Indonesia", code: "id", region: "Asia"},
    {name: "Philippines", code: "ph", region: "Asia"},
     {name: "Saudi Arabia", code: "sa", region: "Asia"},
     {name: "Turkey", code: "tr", region: "Asia"},
